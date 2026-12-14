@@ -38,7 +38,7 @@ function PaymentReceipt() {
             <p>Status</p>
             <strong>PAYMENT STATUS</strong>
             <p>Date & Time</p>
-            <span>Dec 2, 2026</span>
+            <span>Dec 2, 2026 | 14:30 pm</span>
           </div>
         </div>
 
