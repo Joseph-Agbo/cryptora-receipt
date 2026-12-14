@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #080d1c;
+  color: white;
+}
+
+.receipt-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 30px 15px;
+}
+
+.receipt {
+  width: 100%;
+  max-width: 750px;
+  padding: 30px;
+  background: #10182b;
+  border: 1px solid #343c5d;
+  border-radius: 18px;
+}
+
+.header h1 {
+  color: white;
+  margin-bottom: 5px;
+}
+
+.header h1 span {
+  color: #873cff;
+}
+
+.header p {
+  color: #aeb9d7;
+  margin-top: 0;
+}
+
+.demo-label {
+  margin: 25px 0;
+  padding: 12px;
+  text-align: center;
+  color: #ffd36a;
+  border: 1px solid #92702b;
+  background: #332b18;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.success-icon {
+  width: 85px;
+  height: 85px;
+  margin: 25px auto;
+  border-radius: 50%;
+  background: #00d979;
+  color: #071b17;
+  font-size: 55px;
+  text-align: center;
+  line-height: 85px;
+}
+
+h2 {
+  text-align: center;
+  font-size: 32px;
+}
+
+h2 span {
+  color: #00e889;
+}
+
+.message {
+  text-align: center;
+  color: #c4cee8;
+  line-height: 1.7;
+}
+
+.amount-box {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 25px;
+  margin-top: 30px;
+  border: 2px solid #00dc80;
+  border-radius: 15px;
+}
+
+.amount-box h3 {
+  font-size: 34px;
+  margin: 10px 0;
+}
+
+.amount-box p {
+  color: #bac5e1;
+}
+
+.amount-box span {
+  color: #cbd5ef;
+}
+
+.amount-box strong {
+  color: #ffd36a;
+}
+
+.details-title {
+  margin-top: 30px;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 15px;
+  overflow-wrap: anywhere;
+}
+
+.details p {
+  color: #b8c4e5;
+  margin: 0;
+}
+
+.details span {
+  color: white;
+}
+
+.download-btn {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  margin-top: 35px;
+  border: none;
+  border-radius: 30px;
+  background: #7435ed;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  margin-top: 25px;
+  color: #aeb9d7;
+}
+
+@media (max-width: 500px) {
+  .receipt {
+    padding: 18px;
+  }
+
+  .amount-box {
+    flex-direction: column;
+  }
+
+  .details {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .receipt {
+    color: black;
+  }
+}
